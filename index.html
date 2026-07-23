@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>I'm Antonio G.</title>
+    <link rel="icon" href="favicon.jpg" type="image/jpeg">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome para los iconos de redes sociales (placeholder) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="container nav-container">
+            <div class="logo">TniioGz.</div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#inicio" data-es="Inicio" data-en="Home">Inicio</a></li>
+                    <li><a href="#sobre-mi" data-es="Sobre Mí" data-en="About">Sobre Mí</a></li>
+                    <li><a href="#habilidades" data-es="Habilidades" data-en="Skills">Habilidades</a></li>
+                    <li><a href="#proyectos" data-es="Proyectos" data-en="Projects">Proyectos</a></li>
+                </ul>
+            </nav>
+            <div class="lang-toggle">
+                <button id="btn-es" class="lang-btn active">ES</button>
+                <span>|</span>
+                <button id="btn-en" class="lang-btn">EN</button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="inicio" class="hero">
+            <div class="container">
+                <h1 class="hero-title">
+                    <span data-es="Hola, soy" data-en="Hi, I am">Hola, soy</span><br>
+                    <span class="highlight">Antonio Gómez</span>
+                </h1>
+                <p class="hero-subtitle" data-es="Estudiante de Ingeniería en Informática." data-en="Computer Engineering Student.">Estudiante de Ingeniería en Informática.</p>
+                <div class="hero-buttons">
+                    <a href="#proyectos" class="btn btn-primary" data-es="Ver Proyectos" data-en="View Projects">Ver Proyectos</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sobre Mí -->
+        <section id="sobre-mi" class="about">
+            <div class="container section-container">
+                <h2 class="section-title" data-es="Sobre Mí" data-en="About Me">Sobre Mí</h2>
+                <div class="about-content">
+                    <p data-es="Soy estudiante de 3er año de Ingeniería en Informática en INACAP. Me apasiona la tecnología y busco desarrollarme en Ciberseguridad, especialmente en las áreas de Auditoría, Blue Team y seguridad en la Nube. A nivel profesional me destaco por mi liderazgo, pensamiento crítico y analítico, manteniendo siempre una comunicación clara. Además, poseo nivel de Inglés inicial enfocado en lo técnico." data-en="I am a 3rd-year Computer Engineering student at INACAP. I am passionate about technology and seek to develop a career in Cybersecurity, specifically in Audit, Blue Team, and Cloud Security. Professionally, I stand out for my leadership, critical and analytical thinking, always maintaining clear communication. Additionally, I have an initial level of English focused on technical reading.">
+                        Soy estudiante de 3er año de Ingeniería en Informática en INACAP. Me apasiona la tecnología y busco desarrollarme en Ciberseguridad, especialmente en las áreas de Auditoría, Blue Team y seguridad en la Nube. A nivel profesional me destaco por mi liderazgo, pensamiento crítico y analítico, manteniendo siempre una comunicación clara. Además, poseo nivel de Inglés inicial enfocado en lo técnico.
+                    </p>
+
+                    <div class="career-progress">
+                        <div class="progress-header">
+                            <span data-es="Progreso de Carrera (Ingeniería en Informática)" data-en="Degree Progress (Computer Engineering)">Progreso de Carrera (Ingeniería en Informática)</span>
+                            <span class="progress-text" data-es="A 3 semestres de titularme" data-en="3 semesters left to graduate">A 3 semestres de titularme</span>
+                        </div>
+                        <div class="progress-bar-container">
+                            <div class="progress-bar" style="width: 62%;"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Habilidades -->
+        <section id="habilidades" class="skills">
+            <div class="container section-container">
+                <h2 class="section-title" data-es="Habilidades" data-en="Skills">Habilidades</h2>
+                <div class="skills-grid">
+                    
+                    <div class="skill-card">
+                        <div class="skill-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                        <h3 data-es="Ciberseguridad" data-en="Cybersecurity">Ciberseguridad</h3>
+                        <ul>
+                            <li data-es="Programación Segura" data-en="Secure Programming">Programación Segura</li>
+                            <li data-es="Seguridad de la Información" data-en="Information Security">Seguridad de la Información</li>
+                            <li data-es="Redes de Datos" data-en="Data Networks">Redes de Datos</li>
+                        </ul>
+                    </div>
+
+                    <div class="skill-card">
+                        <div class="skill-icon"><i class="fa-solid fa-code"></i></div>
+                        <h3 data-es="Desarrollo" data-en="Development">Desarrollo</h3>
+                        <ul>
+                            <li data-es="Desarrollo Front-end" data-en="Front-end Development">Desarrollo Front-end</li>
+                            <li data-es="Desarrollo Back-end" data-en="Back-end Development">Desarrollo Back-end</li>
+                            <li data-es="Metodologías Ágiles" data-en="Agile Methodologies">Metodologías Ágiles</li>
+                        </ul>
+                    </div>
+
+                    <div class="skill-card">
+                        <div class="skill-icon"><i class="fa-solid fa-database"></i></div>
+                        <h3 data-es="Bases de Datos e Infraestructura" data-en="Databases & Infrastructure">Bases de Datos e Infraestructura</h3>
+                        <ul>
+                            <li data-es="Bases de Datos SQL & NoSQL" data-en="SQL & NoSQL Databases">Bases de Datos SQL & NoSQL</li>
+                            <li data-es="Sistemas Operativos" data-en="Operating Systems">Sistemas Operativos</li>
+                            <li data-es="Arquitectura Multi Cloud" data-en="Multi Cloud Architecture">Arquitectura Multi Cloud</li>
+                        </ul>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Cursos y Certificaciones -->
+        <section id="certificaciones" class="certifications">
+            <div class="container section-container">
+                <h2 class="section-title" data-es="Educación y Certificaciones" data-en="Education & Certifications">Educación y Certificaciones</h2>
+                <div class="projects-grid">
+                    
+                    <div class="project-card">
+                        <div class="project-content">
+                            <div class="project-tags" style="margin-bottom: 15px;">
+                                <span data-es="Carrera Universitaria" data-en="University Degree" style="background-color: rgba(16, 185, 129, 0.1); color: var(--accent-green);">Carrera Universitaria</span>
+                            </div>
+                            <h3 class="project-title" data-es="Ingeniería en Informática" data-en="Computer Engineering">Ingeniería en Informática</h3>
+                            <p class="project-desc">INACAP</p>
+                            <div class="project-tags">
+                                <span>Seguridad</span>
+                                <span>BD</span>
+                                <span>Desarrollo</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-card">
+                        <div class="project-content">
+                            <div class="project-tags" style="margin-bottom: 15px;">
+                                <span data-es="Curso Online" data-en="Online Course" style="background-color: rgba(16, 185, 129, 0.1); color: var(--accent-green);">Curso Online</span>
+                            </div>
+                            <h3 class="project-title" data-es="Desarrollo con IA de 0 a Producción" data-en="AI Development from 0 to Production">Desarrollo con IA de 0 a Producción</h3>
+                            <p class="project-desc">MoureDEV / BigSchool</p>
+                            <div class="project-tags">
+                                <span>Python</span>
+                                <span>IA</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-card">
+                        <div class="project-content">
+                            <div class="project-tags" style="margin-bottom: 15px;">
+                                <span data-es="Curso Online" data-en="Online Course" style="background-color: rgba(16, 185, 129, 0.1); color: var(--accent-green);">Curso Online</span>
+                            </div>
+                            <h3 class="project-title" data-es="Fundamentos de HTML y JavaScript" data-en="HTML & JavaScript Fundamentals">Fundamentos de HTML y JavaScript</h3>
+                            <p class="project-desc" data-es="Curso básico de desarrollo web." data-en="Basic web development course.">Curso básico de desarrollo web.</p>
+                            <div class="project-tags">
+                                <span>HTML</span>
+                                <span>JS</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-card">
+                        <div class="project-content">
+                            <div class="project-tags" style="margin-bottom: 15px;">
+                                <span data-es="Taller" data-en="Workshop" style="background-color: rgba(16, 185, 129, 0.1); color: var(--accent-green);">Taller</span>
+                            </div>
+                            <h3 class="project-title" data-es="Taller de Spring Boot (2025)" data-en="Spring Boot Workshop (2025)">Taller de Spring Boot (2025)</h3>
+                            <p class="project-desc">INACAP</p>
+                            <div class="project-tags">
+                                <span>Java</span>
+                                <span>Spring Boot</span>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+        <!-- Proyectos -->
+        <section id="proyectos" class="projects">
+            <div class="container section-container">
+                <h2 class="section-title" data-es="Proyectos" data-en="Projects">Proyectos</h2>
+                <div class="projects-grid">
+                    
+                    <div class="project-card">
+                        <div class="project-content">
+                            <h3 class="project-title" data-es="Sistema POS para Joyería" data-en="Jewelry Store POS System">Sistema POS para Joyería</h3>
+                            <p class="project-desc" data-es="Desarrollo de un sistema de Punto de Venta (POS) sencillo y eficiente para una joyería. Permite registrar ventas, visualizar el historial de transacciones, y gestionar el inventario (agregar, modificar y eliminar artículos)." data-en="Development of a simple and efficient Point of Sale (POS) system for a jewelry store. It allows recording sales, viewing transaction history, and managing inventory (adding, modifying, and deleting items).">
+                                Desarrollo de un sistema de Punto de Venta (POS) sencillo y eficiente para una joyería. Permite registrar ventas, visualizar el historial de transacciones, y gestionar el inventario (agregar, modificar y eliminar artículos).
+                            </p>
+                            <div class="project-tags">
+                                <span>Front-end</span>
+                                <span>Back-end</span>
+                                <span>BD</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-card">
+                        <div class="project-content">
+                            <h3 class="project-title">
+                                <a href="https://github.com/TniiogzDev/MedFlow" target="_blank" data-es="MedFlow (Hospital Regional de Rancagua)" data-en="MedFlow (Regional Hospital of Rancagua)">MedFlow (Hospital Regional de Rancagua) <i class="fa-brands fa-github" style="font-size: 0.9em; margin-left: 5px;"></i></a>
+                            </h3>
+                            <p class="project-desc" data-es="Aplicación web desarrollada para optimizar el registro y envío de datos de Anamnesis en el Hospital Regional de Rancagua, incluyendo comunicación en tiempo real (tipo chat). Aunque el desarrollo avanzó hasta sus etapas finales y cumplió con los requerimientos técnicos, por motivos personales no pude concretar mi práctica profesional allí, por lo que el software no llegó a ser implementado oficialmente." data-en="Web application developed to optimize the registration and transmission of Anamnesis data at the Regional Hospital of Rancagua, including real-time chat communication. Although development reached its final stages and met technical requirements, due to personal reasons I was unable to complete my internship there, so the software was not officially implemented.">
+                                Aplicación web desarrollada para optimizar el registro y envío de datos de Anamnesis en el Hospital Regional de Rancagua, incluyendo comunicación en tiempo real (tipo chat). Aunque el desarrollo avanzó hasta sus etapas finales y cumplió con los requerimientos técnicos, por motivos personales no pude concretar mi práctica profesional allí, por lo que el software no llegó a ser implementado oficialmente.
+                            </p>
+                            <div class="project-tags">
+                                <span>Python</span>
+                                <span>Django</span>
+                                <span>JavaScript</span>
+                                <span>HTML</span>
+                                <span>MySQL</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="container footer-container">
+            <div class="social-links">
+                <!-- Placeholders para que el usuario los rellene después -->
+                <a href="#" class="social-icon" aria-label="LinkedIn" target="_blank"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="#" class="social-icon" aria-label="GitHub" target="_blank"><i class="fa-brands fa-github"></i></a>
+            </div>
+            <p class="footer-text">
+                &copy; <span id="year">2026</span> Antonio Gómez. 
+                <span data-es="Todos los derechos reservados." data-en="All rights reserved.">Todos los derechos reservados.</span>
+            </p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
